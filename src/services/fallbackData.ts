@@ -1,7 +1,7 @@
 import type { DashboardData, NewsItem, StarshipFlight } from '../types';
 
 /** Curated Starship integrated-flight-test history (fallback when API unavailable).
- *  Sources: SpaceX flight pages, Launch Library 2, Wikipedia List of Starship launches, Next Spaceflight (as of 2026-11-15).
+ *  Sources: SpaceX flight pages, Launch Library 2, Wikipedia List of Starship launches, Next Spaceflight, Scientific American (as of 2026-12-22).
  */
 export const FALLBACK_FLIGHTS: StarshipFlight[] = [
   {
@@ -204,9 +204,35 @@ export const FALLBACK_FLIGHTS: StarshipFlight[] = [
     ],
     reachedSpace: true,
   },
+  {
+    id: 'flight-16',
+    flightNumber: 16,
+    name: 'Flight 16',
+    dateUtc: '2026-12-21T21:13:57Z',
+    site: 'Starbase OLP-2',
+    outcome: 'success',
+    summary:
+      'Fifth Block 3 flight (B23/S43) and the third Starship to reach orbit. Liftoff 21:13:57 UTC on Dec 21 from Pad 2, a day after a Dec 20 attempt was scrubbed. Booster 23 returned to the launch site and was caught by the Pad 2 tower about 6.5 minutes after liftoff, the first V3 booster catch, even though one of its three central engines did not light for the landing burn. Ship 43 reached orbit and deployed all 24 Starlink V3 satellites (Group 31-3), three carrying heat-shield cameras. After more than 14 orbits, about 22.5 hours after liftoff, the ship was caught by the Pad 2 tower arms at about 19:45 UTC on Dec 22 — the first flight to recover both the booster and the ship.',
+    milestones: [
+      'First catch of both booster and ship',
+      'First V3 booster tower catch',
+      '24 Starlink V3 deployed',
+      'Third sustained orbit',
+    ],
+    reachedSpace: true,
+  },
 ];
 
 export const FALLBACK_NEWS: NewsItem[] = [
+  {
+    id: 'n11',
+    title:
+      'Flight 16: Booster 23 and Ship 43 both caught at the Pad 2 tower — first recovery of both Starship stages from one flight; 24 Starlink V3 deployed',
+    date: '2026-12-22',
+    source: 'SpaceX',
+    url: 'https://www.spacex.com/launches/starship-flight-16',
+    tag: 'flight',
+  },
   {
     id: 'n10',
     title:
@@ -223,15 +249,6 @@ export const FALLBACK_NEWS: NewsItem[] = [
     date: '2026-09-28',
     source: 'SpaceX',
     url: 'https://www.spacex.com/launches/starship-flight-14',
-    tag: 'flight',
-  },
-  {
-    id: 'n9',
-    title:
-      'Flight 15: provisional NET Oct 19 from Starbase (B22/S42); no official SpaceX date, ship catch still unconfirmed',
-    date: '2026-09-24',
-    source: 'NASASpaceflight',
-    url: 'https://x.com/NASASpaceflight/status/2103132527351259376',
     tag: 'flight',
   },
   {
